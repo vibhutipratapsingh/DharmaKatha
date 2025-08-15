@@ -1,0 +1,192 @@
+Prompt for App Development
+
+Project Name:
+📚 Ancient Tales – Ramayan, Mahabharat, Puranas & Panchatantra Stories
+
+Tech Stack:
+
+Frontend: React Native (Expo or CLI)
+
+Backend: Node.js + Express
+
+Database: MongoDB (for flexibility with text/images/audio)
+
+Authentication: JWT + Google OAuth (via Firebase or passport-google-oauth)
+
+Hosting:
+
+Backend: Render / Railway / AWS
+
+Database: MongoDB Atlas
+
+Deployment: Android APK via Google Play Console
+
+App Requirements
+
+1. Pages / Screens
+
+Onboarding Screens (3–4 slides)
+
+Show features: Read, Learn, Save, Offline Mode
+
+Skip & Next buttons
+
+Sign In / Guest Mode
+
+Google Login & Email+Password Login
+
+Guest mode with limited features (no bookmarks or notes)
+
+Home Page
+
+Categories: Ramayan, Mahabharat, Puranas, Panchatantra
+
+“Featured Story of the Day” section
+
+“Continue Reading” section for logged-in users
+
+Category Listing Page
+
+Story cards with thumbnail, title, short description, read time
+
+Filter by lesson type (Courage, Honesty, Wisdom)
+
+Story Reader Page
+
+Clean typography with adjustable font size
+
+Inline images (optional)
+
+End with “Moral Lesson” box styled in saffron & cream colors
+
+Favorite & Share buttons
+
+Lessons Page
+
+List of all morals from stories, clickable to open related stories
+
+Library Page
+
+Bookmarked stories
+
+Downloaded stories for offline use
+
+Search Page
+
+Search by story name, character, or moral type
+
+Profile / Settings Page
+
+Change language (English, Hindi, Sanskrit)
+
+Toggle dark/light mode
+
+Feedback form
+
+Logout
+
+2. UI/UX Guidelines
+
+Color Palette:
+
+Saffron Gold: #D97706
+
+Deep Earth Brown: #8B4513
+
+Warm Cream: #FFF8E7
+
+Vermilion Red: #C53030
+
+Sage Green: #2F855A
+
+Charcoal: #3B3B3B
+
+Typography:
+
+Headings: Poppins SemiBold
+
+Body: Merriweather / Noto Serif
+
+Quotes: Dancing Script or Italianno
+
+Components:
+
+Rounded buttons with gold-to-vermilion gradient
+
+Story cards with image + border + slight shadow
+
+Moral section with lotus icon & highlighted background
+
+3. Backend Features (Node.js + Express + MongoDB)
+
+Authentication: JWT + Google OAuth
+
+Story Management API:
+
+GET /stories (list by category)
+
+GET /story/:id
+
+POST /story (admin only)
+
+PUT /story/:id (admin only)
+
+DELETE /story/:id (admin only)
+
+Lesson Management API:
+
+GET /lessons
+
+Link lessons to stories
+
+Bookmark & Offline API:
+
+POST /bookmark/:storyId
+
+GET /bookmarks
+
+Offline download endpoint (return JSON or HTML)
+
+Search API:
+
+Full-text search by title, description, lesson keywords
+
+Admin Panel (Optional):
+
+Upload stories with title, content, category, moral, and images
+
+4. Monetization Plan
+
+Integrate Google AdMob for banner & interstitial ads (only between stories, not in reading flow)
+
+Premium subscription:
+
+Ad-free
+
+Unlimited offline downloads
+
+Audio narration
+
+Donation link: Support preservation of Indian culture
+
+5. Extra Features
+
+Audio narration (use Expo AV or react-native-track-player)
+
+Daily “Wisdom Quote” notification
+
+Reading streak badges (gamification)
+
+Kids mode with simplified text
+
+6. Deliverables
+
+Complete React Native code for Android (with theming)
+
+Node.js backend with REST APIs
+
+MongoDB schema for stories, lessons, users, bookmarks
+
+Admin upload interface (basic or web-based)
+
+Play Store–ready APK
